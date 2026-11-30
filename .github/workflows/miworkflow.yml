@@ -7,7 +7,9 @@ jobs:
     saludar:
         runs-on: self-hosted
         steps:
-            - name: "Hola Mundo"
-              run: echo "¡Hola crack! a ver que pex"
-            - name: "ip adress"
-              run: ifconfig
+            - name: "Go to directory"
+              run: cd ~/Projects/workflow-test
+            - name: "check directory"
+              run: ls -lah
+            - name: "run sh"
+              run: ./test.sh
