@@ -5,7 +5,9 @@ on:
 
 jobs:
     saludar:
-        runs-on: ubuntu-latest
+        runs-on: self-hosted
         steps:
             - name: "Hola Mundo"
-              run: echo "¡Hola crack!"
+              run: echo "¡Hola crack! a ver que pex"
+            - name: "ip adress"
+              run: ifconfig
