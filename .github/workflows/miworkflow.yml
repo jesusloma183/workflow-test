@@ -8,7 +8,7 @@ jobs:
         runs-on: self-hosted
         steps:
             - name: "Go to directory"
-              run: cd /home/iee//Projects/workflow-test
+              run: cd /home/iee/Projects/workflow-test
             - name: "check directory"
               run: ls -lah
             - name: "run sh"
