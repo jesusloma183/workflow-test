@@ -1,0 +1,11 @@
+name: "Mi Workflow"
+
+on: 
+    push
+
+jobs:
+    saludar:
+        runs-on: ubuntu-latest
+        steps:
+            - name: "Hola Mundo"
+              run: echo "¡Hola crack!"
